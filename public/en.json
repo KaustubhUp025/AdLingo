@@ -1,0 +1,10 @@
+{
+  "app_title": "AdLingo",
+  "app_tagline": "Turn your voice into multilingual video ads.",
+  "header_language_label": "Language",
+  "language_en": "English",
+  "language_es": "Spanish",
+  "language_fr": "French",
+  "language_label": "Target languages",
+  "language_placeholder": "Select target languages"
+}
